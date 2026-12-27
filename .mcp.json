@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dealtechresearch": {
+      "type": "http",
+      "url": "https://dealtechresearch.com/mcp"
+    }
+  }
+}

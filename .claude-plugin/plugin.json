@@ -1,0 +1,13 @@
+{
+  "name": "dealtechresearch",
+  "displayName": "Deal Tech Research",
+  "version": "1.1.0",
+  "description": "Sourced records on deal and M&A software from Deal Tech Research: shortlist and compare products, estimate costs and prepare sales calls. Includes templates for due diligence requests.",
+  "author": {
+    "name": "The Research HQ",
+    "email": "editors@theresearchhq.com"
+  },
+  "homepage": "https://dealtechresearch.com/tools/mcp-server/",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://dealtechresearch.com/privacy/"
+}
